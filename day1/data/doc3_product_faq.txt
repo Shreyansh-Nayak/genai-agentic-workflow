@@ -1,0 +1,27 @@
+Company: Acme Corp
+Document: Product FAQ — AcmeSuite v3.0
+Version: 2024
+
+PRODUCT OVERVIEW
+----------------
+AcmeSuite is an enterprise resource planning (ERP) platform that integrates HR, Finance, Inventory, and CRM modules into a single cloud-based system.
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: How do I reset my AcmeSuite password?
+A: Navigate to the login page and click "Forgot Password". An OTP will be sent to your registered email. OTPs expire in 10 minutes. If you don't receive the email, check your spam folder or contact support@acmecorp.com.
+
+Q: Can I export data from AcmeSuite?
+A: Yes. All modules support export to CSV and Excel. PDF export is available in the Finance and HR modules only. Bulk exports of more than 10,000 rows require a data request submitted to IT.
+
+Q: What browsers are supported?
+A: AcmeSuite supports Chrome (v110+), Edge (v110+), and Firefox (v115+). Safari is supported in read-only mode. Internet Explorer is not supported.
+
+Q: What is the system uptime SLA?
+A: Acme guarantees 99.9% uptime, excluding scheduled maintenance windows. Maintenance is scheduled on the first Sunday of every month from 2 AM to 4 AM IST.
+
+Q: How is my data backed up?
+A: Data is backed up every 6 hours to geographically redundant cloud storage. Backups are retained for 90 days. Point-in-time recovery is available up to 30 days.
+
+Q: How do I raise a support ticket?
+A: Visit help.acmecorp.com and click "New Ticket". Priority levels are P1 (critical, 1-hour SLA), P2 (high, 4-hour SLA), and P3 (normal, 24-hour SLA).

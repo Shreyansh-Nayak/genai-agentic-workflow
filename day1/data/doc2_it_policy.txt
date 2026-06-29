@@ -1,0 +1,27 @@
+Company: Acme Corp
+Document: IT & Security Policy
+Version: 2024
+
+PASSWORD POLICY
+---------------
+All employee passwords must be at least 12 characters long and include uppercase, lowercase, numbers, and special characters. Passwords must be changed every 90 days. Reuse of the last 5 passwords is prohibited.
+
+Multi-factor authentication (MFA) is mandatory for all corporate accounts including email, VPN, and the HR portal.
+
+DATA CLASSIFICATION
+-------------------
+Data is classified into four levels:
+1. Public — can be shared freely (e.g., press releases, marketing material)
+2. Internal — for employee use only (e.g., internal memos, process docs)
+3. Confidential — restricted to authorised personnel (e.g., salary data, contracts)
+4. Restricted — highest sensitivity, requires CTO approval to access (e.g., source code, customer PII)
+
+DEVICE POLICY
+-------------
+All company laptops must have full-disk encryption enabled (BitLocker for Windows, FileVault for macOS). Personal devices must not be used to access confidential or restricted data without prior IT approval.
+
+Employees leaving the company must return all devices within 3 business days. Remote wipe will be initiated on unreturned devices.
+
+INCIDENT REPORTING
+------------------
+Any suspected security breach must be reported to security@acmecorp.com within 1 hour of detection. The IT Security team will initiate a response within 4 hours.

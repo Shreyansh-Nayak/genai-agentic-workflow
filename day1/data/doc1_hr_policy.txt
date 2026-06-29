@@ -1,0 +1,23 @@
+Company: Acme Corp
+Document: HR Policy Manual
+Version: 2024
+
+LEAVE POLICY
+------------
+Employees are entitled to 18 days of paid annual leave per year. Leave must be applied for at least 5 working days in advance using the HR portal. Unused leave can be carried forward for up to 6 months into the next calendar year.
+
+Sick Leave: Employees receive 12 days of paid sick leave annually. A medical certificate is required for absences exceeding 3 consecutive days.
+
+Maternity Leave: 26 weeks of paid maternity leave is provided as per the Maternity Benefit Act. Paternity leave is 5 working days.
+
+WORK FROM HOME POLICY
+---------------------
+Employees may work from home up to 2 days per week with prior approval from their manager. All remote employees must be available on Slack between 10 AM – 4 PM IST (core hours).
+
+PERFORMANCE REVIEW
+------------------
+Performance reviews are conducted bi-annually — in June and December. Ratings are on a scale of 1–5. Employees rated below 2 for two consecutive cycles may be placed on a Performance Improvement Plan (PIP).
+
+CODE OF CONDUCT
+---------------
+All employees must maintain professional behaviour and treat colleagues with respect. Harassment, discrimination, or bullying of any kind is a zero-tolerance policy and may result in immediate termination.
